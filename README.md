@@ -17,7 +17,9 @@ An automated data pipeline and interactive dashboard that collects job listings 
 
 ## Project Flow Diagram
 
-![Job Listing Analyzer pipeline flow]<img width="1035" height="569" alt="image" src="https://github.com/user-attachments/assets/fe071bc0-17bb-45b9-806c-714921d5f63a" />
+<img width="2682" height="972" alt="pipeline-flow (1)" src="https://github.com/user-attachments/assets/03e58fd8-3b2d-4f4c-9091-f32cf91d8296" />
+
+
 
 
 The pipeline follows these stages:
