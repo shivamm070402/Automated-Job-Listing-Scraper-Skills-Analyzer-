@@ -57,14 +57,14 @@ Job-Listing-Analyzer/
 ├── database.py
 ├── requirements.txt
 ├── jobs.db                  # Generated when pipeline runs
-├── jobs.csv                 # Optional raw scraper export
+├── jobs.csv                 
 ├── reports/
 │   └── jobs_report.csv      # Generated report
 ├── docs/
 │   └── images/
 │       ├── pipeline-flow.png
-│       ├── dashboard-overview.png   # Add your screenshot
-│       └── job-listings.png         # Add your screenshot
+│       ├── dashboard-overview.png   
+│       └── job-listings.png         
 └── README.md
 ```
 
@@ -145,19 +145,21 @@ This section is reserved for screenshots of the **actual output from your local 
 
 ### 1. Dashboard Overview
 
-![Dashboard overview](docs/images/dashboard-overview.png)
+<img width="1035" height="512" alt="image" src="https://github.com/user-attachments/assets/92c0bc52-bcff-4dd7-a373-e03ab407bd8e" />
 
-*Add a screenshot showing the dashboard title, KPI cards, filters, and charts.*
+
+
 
 ### 2. Job Listings Table
 
-![Job listings table](docs/images/job-listings.png)
+<img width="1307" height="599" alt="image" src="https://github.com/user-attachments/assets/dd639b85-8cc9-4694-9264-1073e9237b55" />
 
-*Add a screenshot showing job titles, companies, locations, extracted skills, and application links.*
+
 
 ### 3. CSV Report
 
-Add a screenshot of `reports/jobs_report.csv` opened in Excel or another spreadsheet application.
+<img width="1361" height="507" alt="image" src="https://github.com/user-attachments/assets/e9b13c83-6ff0-4382-aca7-601331a528ee" />
+
 
 ## Database Schema
 
