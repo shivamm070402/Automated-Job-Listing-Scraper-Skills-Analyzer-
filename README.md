@@ -237,6 +237,3 @@ Keep a `UNIQUE` constraint on `job_url` and use an insert strategy such as `INSE
 
 Use official APIs, public feeds, or sources that explicitly permit your intended collection. Respect each source's terms, rate limits, robots directives where applicable, and privacy requirements. Do not bypass authentication, access controls, CAPTCHAs, or technical restrictions.
 
-## License
-
-Choose and add a license before making the repository public. If you do not intend to grant reuse rights, do not add an open-source license by default.
